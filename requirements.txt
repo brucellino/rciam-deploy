@@ -5,7 +5,7 @@ ansible-core==2.18.18rc1
 ansible-lint==24.2.1
 attrs==23.2.0
 black==24.3.0
-bracex==2.4
+bracex==3.0
 cffi==1.16.0
 click==8.1.7
 cryptography==50.0.0
